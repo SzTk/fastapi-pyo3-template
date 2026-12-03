@@ -1,0 +1,18 @@
+{
+  "name": "fastapi-pyo3",
+  "version": "0.1.0",
+  "description": "Pattern and reference implementation for writing CPU-heavy parts of a FastAPI backend in Rust (PyO3 + maturin), built with uv and a two-stage Docker image",
+  "author": {
+    "name": "SzTk"
+  },
+  "license": "MIT-0",
+  "repository": "https://github.com/SzTk/fastapi-pyo3-template",
+  "keywords": [
+    "fastapi",
+    "rust",
+    "pyo3",
+    "maturin",
+    "uv",
+    "docker"
+  ]
+}

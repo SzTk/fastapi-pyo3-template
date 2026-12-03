@@ -1,0 +1,16 @@
+[package]
+name = "rust_core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "rust_core"
+# cdylib: the Python extension built by maturin.
+# rlib:   lets `cargo test` link the pure-Rust logic without Python.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Do NOT enable the `extension-module` feature here. maturin turns it on at build
+# time (see [tool.maturin] in pyproject.toml). Enabling it here makes `cargo test`
+# fail to link against libpython.
+pyo3 = "0.28"

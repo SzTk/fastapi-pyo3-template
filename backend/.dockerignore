@@ -1,0 +1,9 @@
+# Host build artifacts must not enter the image: rust/target is large, and a host
+# .venv contains a .so built for the host, not the container.
+.venv/
+rust/target/
+**/__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tests/
